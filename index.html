@@ -3,73 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Moj CV — izradi životopis</title>
+  <title>mojcv+ — izradi životopis</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#top" aria-label="Moj CV početna">moj<span>cv</span><b>+</b></a>
-    <div class="top-actions">
-      <span class="saved"><i></i> Sprema se automatski</span>
-      <button class="button button-primary" id="downloadTop">Preuzmi PDF <span>↗</span></button>
-    </div>
-  </header>
-
+  <header class="topbar"><a class="brand" href="#top">moj<span>cv</span><b>+</b></a><div class="top-actions"><span class="saved"><i></i> Sprema se automatski</span><button class="button button-primary" id="downloadTop">Preuzmi PDF <span>↗</span></button></div></header>
   <main id="top" class="app-shell">
-    <section class="intro">
-      <div>
-        <p class="eyebrow">BESPLATNO · BEZ REGISTRACIJE</p>
-        <h1>Tvoj prvi korak<br><em>prema poslu.</em></h1>
-        <p class="lead">Ispuni podatke, odaberi stil i spremi životopis spreman za slanje. Tvoji podaci ostaju samo na ovom uređaju.</p>
-      </div>
-      <div class="progress-card">
-        <div class="progress-top"><strong>Napredak</strong><span id="progressText">0%</span></div>
-        <div class="progress-track"><div id="progressBar"></div></div>
-        <small>Popuni osnovne podatke za početak.</small>
-      </div>
-    </section>
-
+    <section class="intro"><div><p class="eyebrow">BESPLATNO · BEZ REGISTRACIJE</p><h1>Tvoj prvi korak<br><em>prema poslu.</em></h1><p class="lead">Ispuni podatke, odaberi stil i spremi životopis spreman za slanje. Tvoji podaci ostaju samo na ovom uređaju.</p></div><div class="progress-card"><div class="progress-top"><strong>Napredak</strong><span id="progressText">0%</span></div><div class="progress-track"><div id="progressBar"></div></div><small>Popuni osnovne podatke za početak.</small></div></section>
     <div class="workspace">
       <section class="editor-panel">
         <div class="section-heading"><span class="number">01</span><div><h2>Osobni podaci</h2><p>Kako te poslodavac može kontaktirati?</p></div></div>
-        <div class="form-grid">
-          <label>Ime i prezime<input id="name" placeholder="npr. Ana Horvat" /></label>
-          <label>Željena pozicija<input id="role" placeholder="npr. Junior dizajnerica" /></label>
-          <label>E-mail<input id="email" type="email" placeholder="ana@email.com" /></label>
-          <label>Telefon<input id="phone" placeholder="091 123 4567" /></label>
-          <label>Grad<input id="city" placeholder="Zagreb, Hrvatska" /></label>
-          <label>LinkedIn ili portfolio<input id="link" placeholder="linkedin.com/in/tvoje-ime" /></label>
-        </div>
-
-        <div class="section-heading with-tip"><span class="number">02</span><div><h2>Kratko o meni</h2><p>Predstavi se u dvije do tri rečenice.</p></div><button class="tip" data-tip="Napiši tko si, što znaš i kakvu priliku tražiš. Budi konkretan i pozitivan.">Savjet ✦</button></div>
-        <label class="full-width"><textarea id="about" rows="4" placeholder="Znatiželjna sam i odgovorna studentica koja voli učiti nove stvari...\nNapiši kratak uvod koji pokazuje tvoju motivaciju."></textarea></label>
-
-        <div class="section-heading with-tip"><span class="number">03</span><div><h2>Obrazovanje</h2><p>Najnovije obrazovanje prikaži prvo.</p></div><button class="tip" data-tip="Ako još studiraš, napiši smjer i očekivanu godinu završetka.">Savjet ✦</button></div>
-        <div class="form-grid"><label>Škola / fakultet<input id="school" placeholder="npr. Fakultet organizacije i informatike" /></label><label>Smjer i razdoblje<input id="study" placeholder="Informacijski sustavi · 2022 – danas" /></label></div>
-
-        <div class="section-heading with-tip"><span class="number">04</span><div><h2>Iskustvo</h2><p>Praksa, projekti, volontiranje ili studentski posao.</p></div><button class="tip" data-tip="Nemaš formalno iskustvo? Upiši školski projekt, praksu, volontiranje ili vlastiti projekt.">Savjet ✦</button></div>
-        <label>Naslov iskustva<input id="experienceTitle" placeholder="npr. Volonterka · Udruga Mladi za grad" /></label>
-        <label>Opis<input id="experienceText" placeholder="npr. Organizirala sam objave za društvene mreže i pomogla na događanjima." /></label>
-
+        <div class="form-grid"><label>Ime i prezime<input id="name" placeholder="npr. Ana Horvat" /></label><label>Željena pozicija<input id="role" placeholder="npr. Junior dizajnerica" /></label><label>E-mail<input id="email" type="email" placeholder="ana@email.com" /></label><label>Telefon<input id="phone" placeholder="091 123 4567" /></label><label>Grad<input id="city" placeholder="Zagreb, Hrvatska" /></label><label>LinkedIn ili portfolio<input id="link" placeholder="linkedin.com/in/tvoje-ime" /></label></div>
+        <div class="section-heading with-tip"><span class="number">02</span><div><h2>Kratko o meni</h2><p>Predstavi se u dvije do tri rečenice.</p></div><button class="tip" data-tip="Napiši tko si, što znaš i kakvu priliku tražiš.">Savjet ✦</button></div><label class="full-width"><textarea id="about" rows="4" placeholder="Znatiželjna sam i odgovorna studentica koja voli učiti nove stvari..."></textarea></label>
+        <div class="section-heading with-tip"><span class="number">03</span><div><h2>Obrazovanje</h2><p>Dodaj škole, fakultete i tečajeve.</p></div><button class="tip" data-tip="Najnovije obrazovanje prikaži prvo.">Savjet ✦</button></div>
+        <div id="educationFields"><div class="repeat-block"><div class="form-grid"><label>Škola / fakultet<input class="school" placeholder="npr. Fakultet organizacije i informatike" /></label><label>Smjer i razdoblje<input class="study" placeholder="Informacijski sustavi · 2022 – danas" /></label></div></div></div><button class="add-button" id="addEducation">＋ Dodaj još obrazovanja</button>
+        <div class="section-heading with-tip"><span class="number">04</span><div><h2>Iskustvo</h2><p>Praksa, projekti, volontiranje ili studentski posao.</p></div><button class="tip" data-tip="Nemaš formalno iskustvo? Upiši školski projekt ili volontiranje.">Savjet ✦</button></div>
+        <div id="experienceFields"><div class="repeat-block"><label>Naslov iskustva<input class="experienceTitle" placeholder="npr. Volonterka · Udruga Mladi za grad" /></label><label>Opis<input class="experienceText" placeholder="npr. Organizirala sam objave za društvene mreže." /></label></div></div><button class="add-button" id="addExperience">＋ Dodaj još iskustva</button>
         <div class="section-heading"><span class="number">05</span><div><h2>Vještine i jezici</h2><p>Odaberi ono što najbolje opisuje tvoje sposobnosti.</p></div></div>
-        <div class="form-grid"><label>Vještine<input id="skills" placeholder="Canva, Excel, komunikacija, timski rad" /></label><label>Jezici<input id="languages" placeholder="Engleski — B2, Njemački — A2" /></label></div>
+        <div class="form-grid"><label>Vještine<input id="skills" placeholder="Canva, Excel, komunikacija, timski rad" /></label><label>Jezik<input id="languageName" placeholder="npr. Engleski" /></label><label>Razina jezika<select id="languageLevel"><option value="">Odaberi razinu</option><option>A1 — početna</option><option>A2 — osnovna</option><option>B1 — srednja</option><option>B2 — viša srednja</option><option>C1 — napredna</option><option>C2 — izvrsna</option><option>Materinski jezik</option></select></label></div>
+        <div class="utility-row"><button class="button button-secondary" id="sampleButton">✨ Ispuni primjer</button><button class="clear-button" id="clearButton">Obriši sve podatke</button></div>
+        <div class="premium-card"><div><span class="premium-label">MOJCV+ PREMIUM</span><h3>Predlošci koji se pamte.</h3><p>Posebno dizajnirani CV-i, zamolba uz životopis i pomoć pri prilagodbi oglasu.</p></div><div class="premium-price">od <strong>2,99 €</strong><button class="button button-premium" id="premiumButton">Pogledaj premium</button></div></div>
       </section>
-
-      <aside class="preview-area">
-        <div class="preview-toolbar"><div><span class="live-dot"></span><strong>Pregled uživo</strong></div><div class="template-picker"><button class="template active" data-template="classic">Klasični</button><button class="template" data-template="modern">Moderni</button><button class="template" data-template="minimal">Minimalni</button></div></div>
-        <div class="paper-wrap"><article id="resume" class="resume classic">
-          <header class="resume-header"><div><h2 data-out="name">Tvoje ime</h2><p data-out="role">Željena pozicija</p></div><div class="contact"><span data-out="email">tvoj@email.com</span><span data-out="phone">091 000 0000</span><span data-out="city">Zagreb, Hrvatska</span></div></header>
-          <div class="resume-body"><section class="resume-main"><div class="resume-section"><h3>Profil</h3><p data-out="about" class="multiline">Kratki opis o tebi pojavit će se ovdje. Iskoristi ga da pokažeš svoju motivaciju i osobnost.</p></div><div class="resume-section"><h3>Iskustvo</h3><h4 data-out="experienceTitle">Tvoje iskustvo</h4><p data-out="experienceText" class="muted">Dodaj praksu, projekt, volontiranje ili posao.</p></div><div class="resume-section"><h3>Obrazovanje</h3><h4 data-out="school">Tvoja škola ili fakultet</h4><p data-out="study" class="muted">Smjer · razdoblje</p></div></section><aside class="resume-side"><div class="resume-section"><h3>Vještine</h3><p data-out="skills" class="multiline">Dodaj svoje vještine</p></div><div class="resume-section"><h3>Jezici</h3><p data-out="languages" class="multiline">Dodaj jezike i razinu</p></div><div class="resume-section"><h3>Kontakt</h3><p data-out="link" class="link-out">Tvoj LinkedIn ili portfolio</p></div></aside></div>
-        </article></div>
-        <button class="button button-download" id="downloadBottom">Preuzmi životopis kao PDF <span>↓</span></button>
-        <p class="privacy-note">🔒 Podaci se spremaju lokalno u tvom pregledniku.</p>
-      </aside>
+      <aside class="preview-area"><div class="preview-toolbar"><div><span class="live-dot"></span><strong>Pregled uživo</strong></div><div class="template-picker"><button class="template active" data-template="classic">Klasični</button><button class="template" data-template="modern">Moderni</button><button class="template" data-template="minimal">Minimalni</button></div></div>
+        <div class="paper-wrap"><article id="resume" class="resume classic"><header class="resume-header"><div><h2 data-out="name">Tvoje ime</h2><p data-out="role">Željena pozicija</p></div><div class="contact"><span data-out="email">tvoj@email.com</span><span data-out="phone">091 000 0000</span><span data-out="city">Zagreb, Hrvatska</span><span data-out="link">LinkedIn ili portfolio</span></div></header><div class="resume-body"><section class="resume-main"><div class="resume-section"><h3>Profil</h3><p data-out="about" class="multiline">Kratki opis o tebi pojavit će se ovdje.</p></div><div class="resume-section"><h3>Iskustvo</h3><div id="resumeExperience"><h4>Tvoje iskustvo</h4><p class="muted">Dodaj praksu, projekt, volontiranje ili posao.</p></div></div><div class="resume-section"><h3>Obrazovanje</h3><div id="resumeEducation"><h4>Tvoja škola ili fakultet</h4><p class="muted">Smjer · razdoblje</p></div></div></section><aside class="resume-side"><div class="resume-section"><h3>Vještine</h3><p data-out="skills" class="multiline">Dodaj svoje vještine</p></div><div class="resume-section"><h3>Jezici</h3><p data-out="languages" class="multiline">Dodaj jezik i razinu</p></div></aside></div></article></div><button class="button button-download" id="downloadBottom">Preuzmi životopis kao PDF <span>↓</span></button><p class="privacy-note">🔒 Podaci se spremaju lokalno u tvom pregledniku.</p></aside>
     </div>
-  </main>
-  <div class="toast" id="toast">Podaci su spremljeni na ovom uređaju.</div>
-  <script src="script.js"></script>
-</body>
-</html>
+  </main><div class="toast" id="toast">Podaci su spremljeni na ovom uređaju.</div><script src="script.js"></script>
+</body></html>
